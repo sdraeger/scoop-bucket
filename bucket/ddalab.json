@@ -1,12 +1,12 @@
 {
-  "version": "2.11.0",
+  "version": "2.11.1",
   "description": "Delay differential analysis of EEG, iEEG and other multichannel recordings: the ddalab command line",
   "homepage": "https://ddalab.org/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/sdraeger/DDALAB/releases/download/v2.11.0/ddalab-x86_64-pc-windows-msvc.zip",
-      "hash": "df8779d72c1fd036b4f736eb74efde67939d833bef6572c6ab89353783446f4f"
+      "url": "https://github.com/sdraeger/DDALAB/releases/download/v2.11.1/ddalab-x86_64-pc-windows-msvc.zip",
+      "hash": "6736dc800c7ca5e9848cf529bacb44a0ba380590d24a991b25c854e663065984"
     }
   },
   "bin": "ddalab.exe",
